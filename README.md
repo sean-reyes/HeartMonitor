@@ -1,4 +1,4 @@
-# Heart Tools
+# Heart Tools wip
 
 A learning project that started as a heart disease risk estimator and grew into a multi-section prototype exploring how machine learning can work with different kinds of cardiac data: clinical measurements, echocardiograms and ECGs, with cardiac MRI and valve imaging planned.
 
